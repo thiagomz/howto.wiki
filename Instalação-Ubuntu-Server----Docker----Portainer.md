@@ -13,7 +13,7 @@ Criar um servidor linux com Docker gerido com o Portainer para criação de stac
 Habilitar SSH
 
    ```console
-   $ apt install openssh-server`
+   $ apt install openssh-server
    ```
 
 Criar uma regra para redirecionar a porta 2222 para 22 da guest vm no Virtualbox.
@@ -25,7 +25,7 @@ Acessar o servidor no virtualbox (local)
 > Use seu cliente de ssh preferido, Terminal, Remina, MobaXterm, etc.
 
    ```console
-   $ ssh localhost -l vboxuser -p 2222`
+   $ ssh localhost -l vboxuser -p 2222
    ```
 Atualizar o Linux
 
